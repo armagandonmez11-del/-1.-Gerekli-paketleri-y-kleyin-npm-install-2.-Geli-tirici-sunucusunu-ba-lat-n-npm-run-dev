@@ -1,0 +1,6 @@
+{
+  "name": "BidMaster - Canlı Açık Artırma & Müzayede Platformu",
+  "description": "Gerçek zamanlı canlı teklif verme, Anti-Snipe (son 2 dakika uzatma) koruması, dinamik müzayede yönetimi, anlık bildirimler ve demo ödeme simülasyonlu açık artırma platformu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
